@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resto Nusantara — Lezat & Mengundang</title>
+  <meta name="description" content="Resto Nusantara — makanan lezat, suasana hangat. Reservasi online & menu spesial." />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">Resto Nusantara</a>
+      <nav class="nav" id="nav">
+        <a href="#menu">Menu</a>
+        <a href="#specials">Spesial</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reservasi">Reservasi</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+      <button id="nav-toggle" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h1 class="headline reveal">Selamat Datang di Resto Nusantara</h1>
+          <p class="lead reveal delay-1">Nikmati cita rasa otentik dengan suasana hangat — pesan meja, lihat menu spesial hari ini, dan rasakan pengalaman kuliner yang tak terlupakan.</p>
+          <div class="hero-cta reveal delay-2">
+            <a class="btn" href="#menu">Lihat Menu</a>
+            <a class="btn ghost" href="#reservasi">Reservasi Sekarang</a>
+          </div>
+          <ul class="hero-features reveal delay-3">
+            <li>Masakan Rumah & Tradisional</li>
+            <li>Bahan Segar Lokal</li>
+            <li>Delivery & Takeaway</li>
+          </ul>
+        </div>
+
+        <div class="hero-right">
+          <div class="card floating">
+            <picture>
+              <img src="enak.jpg" alt="Nasi dan lauk tradisional" class="hero-photo">
+            </picture>
+            <div class="badge">Spesial Hari Ini: Nasi Liwet</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated food particles -->
+      <div class="particles" aria-hidden="true">
+        <span class="p p1">🍛</span>
+        <span class="p p2">🍲</span>
+        <span class="p p3">🥗</span>
+        <span class="p p4">🍰</span>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="section menu">
+      <div class="container">
+        <h2 class="section-title reveal">Menu Pilihan</h2>
+        <p class="section-sub reveal delay-1">Kombinasi rasa tradisional dan presentasi modern — tersedia untuk makan di tempat, bawa pulang, atau delivery.</p>
+
+        <div class="menu-grid">
+          <article class="menu-card reveal delay-2">
+            <div class="thumb" style="background-image:url('Nasi Liwet Sunda.jpeg')"></div>
+            <div class="body">
+              <h3>Nasi Liwet</h3>
+              <p class="desc">Nasi gurih dimasak santan, disajikan dengan ayam suwir dan sambal terasi.</p>
+              <div class="meta">
+                <span class="price">Rp 28.000</span>
+                <a class="project-link" href="#" data-menu="Nasi Liwet">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal delay-3">
+            <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1525755662778-989d0524087e?w=800&q=80&auto=format&fit=crop&crop=faces')"></div>
+            <div class="body">
+              <h3>Sop Buntut</h3>
+              <p class="desc">Kaldu kaya rasa dengan buntut lembut dan sayuran segar.</p>
+              <div class="meta">
+                <span class="price">Rp 55.000</span>
+                <a class="project-link" href="#" data-menu="Sop Buntut">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal delay-4">
+            <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80&auto=format&fit=crop&crop=faces')"></div>
+            <div class="body">
+              <h3>Gado-Gado</h3>
+              <p class="desc">Sayur segar, tahu, tempe, dan saus kacang spesial rumah.</p>
+              <div class="meta">
+                <span class="price">Rp 24.000</span>
+                <a class="project-link" href="#" data-menu="Gado-Gado">Pesan</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal delay-5">
+            <div class="thumb" style="background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80&auto=format&fit=crop&crop=faces')"></div>
+            <div class="body">
+              <h3>Pisang Goreng Cokelat</h3>
+              <p class="desc">Penutup manis, garing, cocok untuk dinikmati bersama kopi.</p>
+              <div class="meta">
+                <span class="price">Rp 12.000</span>
+                <a class="project-link" href="#" data-menu="Pisang Goreng Cokelat">Pesan</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIALS -->
+    <section id="specials" class="section specials">
+      <div class="container">
+        <h2 class="section-title reveal">Spesial Hari Ini</h2>
+        <div class="special-card reveal delay-1">
+          <div class="special-left">
+            <h3>Promo Paket Keluarga</h3>
+            <p>Dapatkan diskon 15% untuk paket untuk 4 orang — nasi, lauk, sayur, dan 2 minuman.</p>
+            <a class="btn" href="#reservasi">Ambil Promo</a>
+          </div>
+          <div class="special-right">
+            <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?w=800&q=80&auto=format&fit=crop&crop=faces" alt="Promo paket keluarga">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <h2 class="section-title reveal">Gallery</h2>
+        <div class="gallery-grid reveal delay-1">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700&q=60&auto=format&fit=crop&crop=faces" alt="Makanan 1" data-full="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1400&q=80&auto=format&fit=crop&crop=faces">
+          <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?w=700&q=60&auto=format&fit=crop&crop=faces" alt="Makanan 2" data-full="https://images.unsplash.com/photo-1525755662778-989d0524087e?w=1400&q=80&auto=format&fit=crop&crop=faces">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=700&q=60&auto=format&fit=crop&crop=faces" alt="Makanan 3" data-full="https://images.unsplash.com/photo-1544025162-d76694265947?w=1400&q=80&auto=format&fit=crop&crop=faces">
+          <img src="steak.jpeg" alt="Makanan 4" data-full="https://images.unsplash.com/photo-1543352634-7bdbd4a3bdb7?w=1400&q=80&auto=format&fit=crop&crop=faces">
+        </div>
+      </div>
+    </section>
+
+    <!-- RESERVATION -->
+    <section id="reservasi" class="section reservasi">
+      <div class="container">
+        <h2 class="section-title reveal">Reservasi Meja</h2>
+        <p class="section-sub reveal delay-1">Isi data reservasi — kami konfirmasi secepatnya melalui telepon atau WhatsApp.</p>
+
+        <div class="reservasi-grid">
+          <form id="reservasi-form" class="form-card reveal delay-2">
+            <label>Nama
+              <input type="text" name="name" required placeholder="Nama lengkap">
+            </label>
+
+            <label>Telepon / WhatsApp
+              <input type="tel" name="phone" required placeholder="0812xxxx">
+            </label>
+
+            <label>Tanggal & Waktu
+              <input type="datetime-local" name="datetime" required>
+            </label>
+
+            <label>Jumlah Orang
+              <input type="number" name="people" min="1" max="20" value="2" required>
+            </label>
+
+            <label>Catatan (opsional)
+              <textarea name="note" rows="3" placeholder="Permintaan khusus, alergi, dll"></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn">Kirim Reservasi</button>
+              <button type="reset" class="btn ghost">Reset</button>
+            </div>
+            <p class="small muted">Kami akan menghubungi untuk konfirmasi.</p>
+          </form>
+
+          <aside class="contact-card reveal delay-3">
+            <h3>Hubungi Kami</h3>
+            <p>Alamat: Jl. Rumah Makan Lestari No.15, Kota Kuliner</p>
+            <p>Telepon: <a href="tel:+628123456789">+62 812-3456-789</a></p>
+            <p>Jam buka: 10:00 — 22:00</p>
+            <div class="socials">
+              <a href="https://www.instagram.com/" aria-label="Instagram">Instagram</a>
+              <a href="https://web.whatsapp.com/" aria-label="WhatsApp">WhatsApp</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / FOOTER -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title reveal">Kontak & Lokasi</h2>
+        <div class="contact-map reveal delay-1">
+          <!-- Simple stylized map placeholder -->
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d514.6697359612702!2d106.80828161170895!3d-6.742110798970016!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69cc7a91dc45f9%3A0x500b6fe9b2a3db9d!2sRumah%20Makan%20Lestari!5e0!3m2!1sid!2sid!4v1764074010551!5m2!1sid!2sid" width="1100" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Resto Nusantara — Lezat & Mengundang</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="Tutup">✕</button>
+    <img class="lb-image" src="" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
